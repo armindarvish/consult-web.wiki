@@ -2,6 +2,8 @@
 #+title: Announcing consult-web
 
 
+Link to Video: https://www.youtube.com/watch?v=7pDfyqBZwvo
+
 * Web Search in browsers
 Let's take a look at web search in various browsers
 *** FireFox

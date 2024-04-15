@@ -116,9 +116,6 @@ Maker sure to adjust the API key values for your own keys.
 )
 #+end_src
 
-#+RESULTS:
-: t
-
 ** Static Search
 *** Simple Google Search
 We can do google search by calling =consult-web-google=.

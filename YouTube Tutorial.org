@@ -1,9 +1,7 @@
 #+PROPERTIES: header-args:emacs-lisp :results none :lexical t :mkdirp yes :link yes
 #+title: Announcing consult-web
 
-* consult-web preview
-#+attr_org: :width 1600px :height nilpx
-[[file:~/Desktop/Screenshot 2024-04-12 at 11.17.51 AM.png]]
+
 * Web Search in browsers
 Let's take a look at web search in various browsers
 *** FireFox

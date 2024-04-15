@@ -20,7 +20,6 @@ allows using different searhc engines and defining shortcuts
 - Accessing previous search is not straightforward (you have to rely on suggestions or open history yourself)
 - Search results are not neccessarily reproducibile and there is no easy way to save the results
 
-
 * Web Search in Emacs
 Let's take a look at current available packages in Emacs.
 ** Browsers inside Emacs
@@ -384,7 +383,7 @@ Here is an example for taking notes on academic literature. You can further conn
 #+end_src
 
 **** open youtube in mpv
-Here is an example for opening youtube videos with  [[https://mpv.io/][mpv.io]]. 
+Here is an example for opening youtube videos with  [[https://mpv.io/][mpv.io]].
 #+begin_src emacs-lisp
 (defun my:youtube-mpv (url &rest args)
 (interactive (let* ((string (consult-web-dynamic-youtube nil t))
